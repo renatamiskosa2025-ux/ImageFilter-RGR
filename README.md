@@ -38,7 +38,7 @@ Automatic saving is enabled by default. The first result is saved beside the sou
 ```python
 from image_filter import ImageProcessor, adjust_brightness, invert, channel_statistics
 
-processor = ImageProcessor.from_file("data/grace_hopper.jpg")
+processor = ImageProcessor.from_file("data/python_filtered.png")
 processor.apply(adjust_brightness, factor=1.2)
 print(channel_statistics(processor.image))
 processor.apply(invert).save("result.png")

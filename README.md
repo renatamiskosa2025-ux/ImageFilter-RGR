@@ -92,3 +92,17 @@ The project code is available under the MIT License. See `LICENSE`.
 ## Repository submission
 
 Create a private GitHub or GitLab repository under an account controlled by the authors. From this directory, initialize Git, commit the project and add the repository URL as the `origin` remote. Push the branch using the hosting provider's authentication method. Invite `suntez` only after verifying the account on the chosen service. GitLab offers a Developer role. On GitHub, choose an appropriate collaborator permission for the repository and verify the course requirement with the instructor.
+
+
+## Завантажити ImageFilter
+
+Оберіть версію для своєї операційної системи.
+
+| Система | Завантаження |
+| --- | --- |
+| **Windows (x64)** | [⬇️ Завантажити ImageFilter.exe](./installers/windows/ImageFilter.exe?raw=1) |
+| **macOS** | [⬇️ Завантажити ImageFilter.dmg](./installers/macos/ImageFilter.dmg?raw=1) |
+
+На Windows відкрийте файл EXE. На macOS відкрийте DMG і перетягніть **Image Filter** у **Applications**.
+
+[Інформація про файли та контрольні суми SHA-256](./installers/README.md)

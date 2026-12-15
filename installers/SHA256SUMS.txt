@@ -1,0 +1,2 @@
+ea70726b8475e902db0fca20aa30caca382473ecd76c23368e1d122da4d3dbb8  windows/ImageFilter.exe
+b78d5c6b30099b6bf2f8ce22b15d40f037fdb23341b424e24114c7b4eddd9c42  macos/ImageFilter.dmg

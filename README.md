@@ -21,6 +21,10 @@ python -m pytest
 
 On Windows, activate the environment with ` .venv\Scripts\activate ` in Command Prompt. The import name is `image_filter`.
 
+## Installers
+
+Prebuilt files for Windows and macOS are in [installers](installers/README.md). SHA-256 checksums are included.
+
 ## Desktop editor
 
 Run `python app.py` after installation, or select **Terminal > Run Task > Image Filter: Open editor** in VS Code. The editor requires Tkinter, included with standard Python installations on macOS and Windows. On Linux, install the Tkinter system package if needed.

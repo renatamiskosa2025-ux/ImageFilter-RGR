@@ -131,3 +131,11 @@ Actual user instruction:
 > я сам завантажу а ти додаш останні штрихи
 
 Added a Ukrainian quick-start guide and a read-only GitHub Actions test workflow for Python 3.11 and 3.12. The workflow runs after a push or pull request.
+
+## 2026-12-16 — Add installers
+
+Actual user instruction:
+
+> Ці два файли є в папці code. Там є дві окремі папки з image filter. Одна папка називається image filter dmg, друга папка називається image filter exe. І там всередині є і exe файл, і dmg файл. Підготуй новий пакет файлів, які потрібно завантажити командою на Git
+
+Copied the supplied installers into separate platform folders and recorded SHA-256 checksums. Identified the Windows PE format and verified the macOS disk image checksum with hdiutil. Neither installer was launched.

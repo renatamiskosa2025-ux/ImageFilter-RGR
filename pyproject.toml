@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "image-filter-rgr"
+version = "1.0.0"
+description = "Educational RGB image processing and analysis package"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Anna Lototska"}, {name = "Renata Misko"}]
+dependencies = ["Pillow>=10", "numpy>=1.24", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "jupyter>=1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

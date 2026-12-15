@@ -1,0 +1,28 @@
+name: Build Windows EXE
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Check out project
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - name: Build and test
+        shell: pwsh
+        run: ./build_windows.ps1
+      - name: Upload executable
+        uses: actions/upload-artifact@v4
+        with:
+          name: ImageFilter-Windows-x64
+          path: ImageFilter.exe
+          if-no-files-found: error

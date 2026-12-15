@@ -123,3 +123,11 @@ Actual user prompt:
 > Тепер зроби .exe файл для Windows.
 
 Added a PowerShell build script and a manually triggered GitHub Actions workflow for Windows x64. The current environment is macOS arm64 and has no Windows runner. The executable has not been built or tested on Windows.
+
+## 2026-12-16 — Submission preparation
+
+Actual user instruction:
+
+> я сам завантажу а ти додаш останні штрихи
+
+Added a Ukrainian quick-start guide and a read-only GitHub Actions test workflow for Python 3.11 and 3.12. The workflow runs after a push or pull request.

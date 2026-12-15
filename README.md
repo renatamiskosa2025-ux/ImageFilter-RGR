@@ -2,6 +2,8 @@
 ## Розрахункова робота «Image Filter — Python-пакет для обробки та аналізу зображень»
 ### Виконали Лотоцька Анна та Місько Рената
 
+For Ukrainian setup and usage instructions, see [START_UA.md](START_UA.md).
+
 ## Overview
 
 Image Filter is an educational Python package for loading RGB images, applying filters, calculating channel statistics and plotting histograms. Transformations return new arrays. The processor keeps its own copy of the image.

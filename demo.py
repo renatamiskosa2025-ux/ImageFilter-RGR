@@ -14,7 +14,7 @@ def main() -> None:
     root = Path(__file__).resolve().parent
     output = root / "results"
     output.mkdir(exist_ok=True)
-    image = ImageProcessor.from_file(root / "data" / "grace_hopper.jpg").image
+    image = ImageProcessor.from_file(root / "data" / "python_filtered.png").image
     variants = {
         "Original": image,
         "Grayscale": grayscale(image),

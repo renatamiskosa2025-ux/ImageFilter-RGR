@@ -81,10 +81,6 @@ SPEC.md               Architecture and requirements
 PROMPT_HISTORY.md     Actual instructions and changes
 ```
 
-## Image attribution
-
-The example is the official US Navy portrait of Grace Hopper, distributed with Matplotlib as `grace_hopper.jpg`. The file was copied from Matplotlib's installed sample data. The source is identified in its JPEG comment as https://commons.wikimedia.org/wiki/File:Grace_Hopper.jpg . The portrait is marked public domain there as a US government work. See also the Naval History and Heritage Command collection at https://www.history.navy.mil/ . The code license does not change the image's status.
-
 ## License
 
 The project code is available under the MIT License. See `LICENSE`.

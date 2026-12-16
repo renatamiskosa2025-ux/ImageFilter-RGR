@@ -1,8 +1,6 @@
 # Example image attribution
 
-- Subject: Grace Murray Hopper, official US Navy portrait.
-- Local source: Matplotlib sample data, `grace_hopper.jpg`.
-- Original source identified in JPEG metadata: https://commons.wikimedia.org/wiki/File:Grace_Hopper.jpg
-- Status: public domain US government work, as recorded on the source page.
-- SHA-256: a8ca6d734765703b09728ab47fe59f473d93ae3967fc24c7c0288c3c7adb7130
-- Retrieved from the installed Matplotlib sample data on 2026-12-15.
+- Subject: kitten shown in the project example.
+- Source: photograph provided by the project authors (`data/python_filtered.png`).
+- Use: included as the sample image for demonstrating image processing.
+- SHA-256: df50b3644ac3eacfc6953c9d0fefa11eda4a4665615cdf93e20df4eca6614aeb

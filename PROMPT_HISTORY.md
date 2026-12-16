@@ -87,7 +87,7 @@ Changes made
 - Executed all six notebook code cells using the local Python interpreter and stored their outputs.
 - Ran seven unittest tests successfully on Python 3.14.3.
 - An initial installation attempt failed because setuptools was unavailable. A local setuptools 79.0.1 wheel supplied with Python was installed into a temporary directory. The package then built and installed successfully with dependency downloads disabled. The installed package was imported from the temporary target.
-- The notebook image was copied from Matplotlib sample data. Its JPEG metadata identifies the public-domain US Navy portrait of Grace Hopper. The source and checksum are in data/ATTRIBUTION.md.
+- The notebook initially used a Matplotlib sample portrait; it was later replaced by the kitten photo provided by the project authors. The current image source and checksum are recorded in data/ATTRIBUTION.md.
 
 No remote repository was published or shared during this stage.
 
@@ -139,3 +139,9 @@ Actual user instruction:
 > Ці два файли є в папці code. Там є дві окремі папки з image filter. Одна папка називається image filter dmg, друга папка називається image filter exe. І там всередині є і exe файл, і dmg файл. Підготуй новий пакет файлів, які потрібно завантажити командою на Git
 
 Copied the supplied installers into separate platform folders and recorded SHA-256 checksums. Identified the Windows PE format and verified the macOS disk image checksum with hdiutil. Neither installer was launched.
+
+## 2026-12-16 — Replace example photo
+
+- Replaced the sample portrait with the project authors’ kitten photo.
+- Updated the notebook description and image attribution.
+- Kept the saved notebook outputs, which show the kitten and its processed versions.
